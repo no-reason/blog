@@ -1,1 +1,8 @@
 study/books/概率论 (第三版) (苏淳, 冯群强) (z-library.sk, 1lib.sk, z-lib.sk).pdf
+
+# ─── Zotero 文献库（单份存储，由 Zotero 链接附件管理，不进 git）───
+research/security/paper/
+research/security/paper/**
+
+# macOS
+.DS_Store
