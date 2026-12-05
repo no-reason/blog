@@ -5,6 +5,7 @@
 #include<cstring>
 #include<string>
 #include<vector>
+#include<queue>
 using namespace std;
 const int N=100;
 typedef pair<int,int> PII;
