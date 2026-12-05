@@ -42,3 +42,5 @@
 - **Cross-Modal Driven Object Restoration**：利用多视角深度图和CLIP提供跨模态语义先验，通过条件扩散重建清除点云后门Trigger（需关注跨模态特征提取、动态扩散重建和Gated Self-conditioning Modulator）。
 
 - **DADet**：通过检测扩散生成过程中的异常行为统一防御对抗攻击和后门攻击（需关注多条采样链之间的Divergence、Homogeneity以及DAV异常检测指标）。
+
+- ****
