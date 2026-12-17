@@ -15,7 +15,7 @@ $
 &\nabla f(x^{*})^{T}d\geq 0\\
 &又由线性无关约束规范成立\\
 &故知切锥T(x^{*})=线性化可行锥L_{\Omega}(x^{*})\\
-&L_{\Omega}(x^{*})=\{d|\nabla h_{i}(x^*)^{T}d=0,\forall i\in I,\nabla g_j(x^*)^{T}d\leq  0,\forall j\in J\}\\
+&L_{\Omega}(x^{*})=\{d|\nabla h_{i}(x^*)^{T}d=0,\forall i\in I,\nabla g_j(x^*)^{T}d\leq  0,\forall j\in H\}\\
 &设H为J中所有在x^{*}处取等的不等式约束的下标构成的集合\\
 &不妨设H=\{1,\cdots ,q\}\\
 &设A=\begin{bmatrix}
